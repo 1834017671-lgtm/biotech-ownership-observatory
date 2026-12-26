@@ -2351,5 +2351,30 @@
     "MASI"
    ]
   }
+ },
+ {
+  "run": "2026-12-26T09:17:25+00:00",
+  "newFilings": [],
+  "errors": [
+   {
+    "source": "SEC EDGAR",
+    "error": "SEC_USER_AGENT not set; new-filing check skipped"
+   }
+  ],
+  "prices": {
+   "withPrices": 525,
+   "carriedForward": [
+    "BLFS",
+    "PSNL",
+    "RPID",
+    "SLP",
+    "SVA"
+   ],
+   "missing": [
+    "EXAS",
+    "HOLX",
+    "MASI"
+   ]
+  }
  }
 ]

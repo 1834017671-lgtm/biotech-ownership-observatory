@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-25T09:56:33+00:00",
+  "built": "2026-12-26T09:29:28+00:00",
   "methodology": {
     "version": "1.1",
     "asOfNote": "Custom equal-weight equity proxies for subsector beta and relative-alpha measurement. Individual equities only \u2014 not XLV/XBI/IBB/IHI/XPH or other broad ETFs as constituents. SMID Biotech membership is a liquid, XBI-style biotech set (typical SPDR S&P Biotech ETF names and specialist-owned clinical names), reconstructed by ticker rather than ETF holdings files.",
@@ -1914,7 +1914,7 @@
       "return1d": 0.758682397591743,
       "return5d": 3.1373828844042206,
       "return1m": 3.1082108555414405,
-      "return3m": 5.976639378307646,
+      "return3m": 5.976639010669343,
       "returnYtd": 25.590957247973954,
       "fromHigh": -19.574555001887077,
       "breadth1d": 0.8260869565217391,
@@ -2005,7 +2005,7 @@
           "return1d": 0.08050418621767808,
           "return5d": 1.3982428747873588,
           "return1m": 8.2631900184867,
-          "return3m": 9.799105846743306,
+          "return3m": 9.799097391062329,
           "returnYtd": 64.51527525710827,
           "fromHigh": -5.6672118478997335,
           "advDollar": 550652243.6116028,
@@ -2449,7 +2449,7 @@
         "life_science_tools": 7.676686225392679,
         "smid_biotech": 8.996793599322054,
         "cxo_cdmo_cro": -0.40014758477583356,
-        "providers_insurance": 2.357104417131743
+        "providers_insurance": 2.357104784770046
       },
       "eu_pharma": {
         "us_pharma": 7.673485730538296,
@@ -2457,7 +2457,7 @@
         "life_science_tools": 15.350171955930975,
         "smid_biotech": 16.67027932986035,
         "cxo_cdmo_cro": 7.273338145762462,
-        "providers_insurance": 10.03059014767004
+        "providers_insurance": 10.030590515308342
       },
       "life_science_tools": {
         "us_pharma": -7.676686225392679,
@@ -2465,7 +2465,7 @@
         "life_science_tools": 0.0,
         "smid_biotech": 1.3201073739293747,
         "cxo_cdmo_cro": -8.076833810168512,
-        "providers_insurance": -5.319581808260935
+        "providers_insurance": -5.319581440622633
       },
       "smid_biotech": {
         "us_pharma": -8.996793599322054,
@@ -2473,7 +2473,7 @@
         "life_science_tools": -1.3201073739293747,
         "smid_biotech": 0.0,
         "cxo_cdmo_cro": -9.396941184097887,
-        "providers_insurance": -6.63968918219031
+        "providers_insurance": -6.639688814552008
       },
       "cxo_cdmo_cro": {
         "us_pharma": 0.40014758477583356,
@@ -2481,14 +2481,14 @@
         "life_science_tools": 8.076833810168512,
         "smid_biotech": 9.396941184097887,
         "cxo_cdmo_cro": 0.0,
-        "providers_insurance": 2.7572520019075766
+        "providers_insurance": 2.7572523695458795
       },
       "providers_insurance": {
-        "us_pharma": -2.357104417131743,
-        "eu_pharma": -10.03059014767004,
-        "life_science_tools": 5.319581808260935,
-        "smid_biotech": 6.63968918219031,
-        "cxo_cdmo_cro": -2.7572520019075766,
+        "us_pharma": -2.357104784770046,
+        "eu_pharma": -10.030590515308342,
+        "life_science_tools": 5.319581440622633,
+        "smid_biotech": 6.639688814552008,
+        "cxo_cdmo_cro": -2.7572523695458795,
         "providers_insurance": 0.0
       }
     },
